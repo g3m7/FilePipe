@@ -42,7 +42,15 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
+                <activity
+            android:name=".smart.SmartSortActivity"
+            android:label="Sorting"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <!-- In-app manual run: promoted when app goes to background -->
         <service
             android:name=".manualrun.ManualRunForegroundService"
